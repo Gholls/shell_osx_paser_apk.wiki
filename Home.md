@@ -18,5 +18,5 @@ chmod u+x paser.sh
 
 使用记得付费!
 
-付费地址：
+付费地址（仅限PM）：
 http://www.gholl.com/sh_money
