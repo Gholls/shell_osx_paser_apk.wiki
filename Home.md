@@ -21,8 +21,8 @@ chmod u+x aapt
 
 chmod u+x paser.sh
 
-使用记得付费!
+使用记得付费（仅限PM）!
 
-付费地址（仅限PM）：
+付费地址：
 
 http://www.gholl.com/sh_money
